@@ -1,0 +1,23 @@
+@import 'ag-grid-community/styles/ag-grid.css';
+@import 'ag-grid-community/styles/ag-theme-quartz.css';
+
+.appAgGrid {
+  height: 100%;
+  width: 100%;
+  --ag-background-color: var(--surface);
+  --ag-header-background-color: color-mix(in oklab, var(--surface-2), transparent 0%);
+  --ag-border-color: var(--border);
+  --ag-foreground-color: var(--text);
+  --ag-header-foreground-color: var(--text-strong);
+  --ag-secondary-foreground-color: var(--muted);
+  --ag-row-hover-color: color-mix(in oklab, var(--accent), transparent 92%);
+  --ag-selected-row-background-color: color-mix(in oklab, var(--accent), transparent 86%);
+  --ag-odd-row-background-color: color-mix(in oklab, var(--surface), transparent 0%);
+  --ag-font-family: var(--font-sans);
+  --ag-border-radius: 0px;
+}
+
+.appAgOverlay {
+  font-family: var(--font-sans);
+  color: var(--muted);
+}

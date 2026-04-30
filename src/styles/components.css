@@ -1,0 +1,248 @@
+.card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.card-header {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--space-5);
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface-2), transparent 0%);
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.card-body {
+  padding: var(--space-5);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 0%);
+  font-size: 13px;
+  color: var(--text);
+}
+
+.chip-subtle {
+  background: color-mix(in oklab, var(--accent), transparent 90%);
+  border-color: color-mix(in oklab, var(--accent), transparent 70%);
+}
+
+.button {
+  border: 1px solid color-mix(in oklab, var(--accent), transparent 40%);
+  background: color-mix(in oklab, var(--accent), transparent 84%);
+  color: var(--text-strong);
+  padding: 9px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    background 120ms ease;
+}
+
+.button:hover {
+  background: color-mix(in oklab, var(--accent), transparent 78%);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button-secondary {
+  border-color: var(--border);
+  background: color-mix(in oklab, var(--surface-2), transparent 0%);
+}
+
+.iconButton {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface-2), transparent 0%);
+  color: var(--text-strong);
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.iconButton:hover {
+  background: color-mix(in oklab, var(--accent), transparent 92%);
+}
+
+.input,
+.select {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 0%);
+  color: var(--text-strong);
+  padding: 9px 10px;
+  border-radius: 12px;
+  outline: none;
+}
+
+.select-compact {
+  padding: 7px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.tableActions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.inputGroup {
+  display: inline-flex;
+  align-items: center;
+}
+
+.input::placeholder {
+  color: color-mix(in oklab, var(--muted), transparent 10%);
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.statCard {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface-2), transparent 0%);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4);
+}
+
+.statCard-label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.statCard-value {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 750;
+  color: var(--text-strong);
+  letter-spacing: -0.02em;
+}
+
+.statCard-hint {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tableCard {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: color-mix(in oklab, var(--surface), transparent 0%);
+}
+
+.tableCard-header {
+  padding: var(--space-4);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface-2), transparent 0%);
+}
+
+.tableCard-title {
+  font-weight: 650;
+  color: var(--text-strong);
+}
+
+.tableCard-actions {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.tableCard-grid {
+  height: auto;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.pill-green {
+  background: color-mix(in oklab, var(--success), transparent 86%);
+  border-color: color-mix(in oklab, var(--success), transparent 60%);
+}
+
+.pill-amber {
+  background: color-mix(in oklab, var(--warning), transparent 86%);
+  border-color: color-mix(in oklab, var(--warning), transparent 60%);
+}
+
+.pill-red {
+  background: color-mix(in oklab, var(--danger), transparent 86%);
+  border-color: color-mix(in oklab, var(--danger), transparent 60%);
+}
+
+.loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.loader-spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 2px solid color-mix(in oklab, var(--muted), transparent 60%);
+  border-top-color: color-mix(in oklab, var(--accent), transparent 0%);
+  animation: spin 900ms linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tableCard-grid {
+    height: auto;
+  }
+}

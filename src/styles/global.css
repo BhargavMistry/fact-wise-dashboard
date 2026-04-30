@@ -1,0 +1,49 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-y: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 20% 0%, rgba(96, 165, 250, 0.14), transparent 60%),
+    radial-gradient(900px 480px at 90% 10%, rgba(167, 139, 250, 0.12), transparent 55%), var(--bg);
+  line-height: 1.35;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+  color: var(--text-strong);
+  letter-spacing: -0.01em;
+}
+
+.mutedText {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.spacer {
+  height: var(--space-4);
+}
